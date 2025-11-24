@@ -13,5 +13,26 @@
 
 .stat-card h2 {
   font-size: 40px;
-  color: #00eaff;
+  color: #199b08;
 }
+
+.qualification-box {
+  margin-top: 40px;
+  text-align: center;
+  color: white;
+}
+
+.qualification-box h2 {
+  color: #1d6e06;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.qualification-box p {
+  font-size: 18px;
+  margin: 5px 0;
+  opacity: 0.8;
+}
+/* .clickable-projectr {
+  text-decoration: underline;
+} */

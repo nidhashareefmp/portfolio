@@ -7,6 +7,8 @@ import Hero from './components/Hero'
 import Carousel from './components/Carousel'
 import Stats from './components/Stats'
 import Footer from './components/Footer'
+import WhyHireMe from './components/Whyhireme'
+import Contact from './components/Contact'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -15,9 +17,12 @@ function App() {
     <>
      <Navbar/> 
      <Hero/>
+     <WhyHireMe/>
      <Stats/>
      <Carousel/>
+     <Contact/>
      <Footer/>
+    
     </>
   )
 }

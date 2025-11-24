@@ -1,19 +1,28 @@
-import React from "react";
+import React, { useState } from "react";
 import "./styles/Navbar.css";
 
 const Navbar = () => {
+  const [open, setOpen] = useState(false);
+
   return (
     <nav className="navbar">
-      <h2 className="logo">MyPortfolio</h2>
+      <div className="hamburger" onClick={() => setOpen(!open)}>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
 
-      <ul className="nav-links">
-        <li>Home</li>
-        <li>Projects</li>
-        <li>About</li>
-        <li>Contact</li>
+      <ul className={open ? "nav-links active" : "nav-links"}>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#whyhireme">About</a></li>
+        <li><a href="#Stats">Education</a></li>
+        <li><a href="#Carousel">Skills</a></li>
+        <li><a href="#contact">Connect</a></li>
       </ul>
 
-      <button className="hire-btn">Hire Me</button>
+      <button className="hire">
+        <a href="#contact">Hire Me</a>
+      </button>
     </nav>
   );
 };
