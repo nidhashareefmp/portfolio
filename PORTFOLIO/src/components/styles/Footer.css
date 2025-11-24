@@ -1,0 +1,13 @@
+.footer {
+  background: #000;
+  color: white;
+  padding: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.footer a {
+  color: #00eaff;
+  text-decoration: none;
+}
