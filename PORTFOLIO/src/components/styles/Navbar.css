@@ -10,7 +10,12 @@
   top: 0;
   z-index: 20;
 }
+.logo a{
+  color: #23990e;
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
 
+}
 /* NAV LINKS */
 .nav-links {
   display: flex;

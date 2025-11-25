@@ -6,6 +6,11 @@ const Navbar = () => {
 
   return (
     <nav className="navbar">
+
+      <div className="logo">
+        <a href="#hero">NIDHAGHAN</a>
+      </div>
+
       <div className="hamburger" onClick={() => setOpen(!open)}>
         <span></span>
         <span></span>

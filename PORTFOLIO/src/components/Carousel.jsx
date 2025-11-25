@@ -19,7 +19,7 @@ const Carousel = () => {
     <section className="carousel-section" id="Carousel">
 
       <div className="carousel-right">
-        <h2>My Skills</h2>
+        <h2>My Skills In:</h2>
 
         <div className="carousel-grid">
           {images.map((pic, index) => (
